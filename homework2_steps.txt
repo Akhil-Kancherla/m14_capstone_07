@@ -1,0 +1,16 @@
+Lesson 7 Homework 2 Assignment
+index.html
+
+##############
+#   Step 1   #
+##############
+
+Add some of your own enhancements to the styling of your website.
+
+You could:
+
+-> Update the font-weight of some elements.
+-> Change the text color or background color of some DIVs.
+-> Add more borders inside of your website.
+
+

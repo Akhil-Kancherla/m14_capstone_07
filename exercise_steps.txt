@@ -1,0 +1,59 @@
+Lesson 7 Exercise Steps
+index.html / style.css / hobbies.html
+
+##################
+#   Exercise 1   #
+##################
+
+Create the basic HTML Structure
+
+1. In style.css, create a new tag that works when the user hovers over a link, such as a:hover.
+   -> Inside of the a:hover tag, set the border-radius to whatever you would like.
+
+2. In style.css, inside of a:hover, set both the color and background-color to something new.
+
+
+##################
+#   Exercise 2   #
+##################
+
+Add some information about yourself
+
+1. In your project file, create a new page called hobbies.html. 
+   -> Then, inside of hobbies.html, delete all of the code that is within the about-me div.
+
+2. In hobbies.html, create an h2 tag and put Hobbies within those tags.
+
+##################
+#   Exercise 3   #
+##################
+
+Add links to other pages
+
+1. In hobbies.html, under the h2 tags, create three divs with a class of “hobby”.
+   -> Then, inside of each div, write down a hobby that you like to do. It can be Coding, Gaming, Martial Arts, etc.
+
+2. In hobbies.html, inside each hobby div, put h3 tags around each hobby you’ve written down.
+   -> Then, under the h3 tags, add p tags that contain some information on why you enjoy that hobby and some more information about it.
+
+##################
+#   Exercise 4   #
+##################
+
+Organize the page with divs
+
+1. In style.css, create a class called hobby so that you may style it.
+   -> Inside of the hobby class, create a border with a size of 1-5px. It can be solid, dashed, dotted, etc. Make it any color you would like.
+
+2. In style.css, inside of the hobby class, add padding with whatever size you would like to add space to the elements inside of each box.
+   -> Then, add a margin-top to add space between the elements.
+
+#################
+#     BONUS     #
+#################
+
+In your editor, upload an image of your choice to your images folder.
+
+Then, in style.css, inside of the body rule, add the image you’ve just added to your editor as a background-image.
+
+Finally, set the background-size to cover so that it fits properly on your webpage.

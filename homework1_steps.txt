@@ -1,0 +1,26 @@
+Lesson 7 Homework 1 Assignment
+index.html
+
+##############
+#   Step 1   #
+##############
+
+-> Add another div that has a class called 'hobby'.
+
+##############
+#   Step 2   #
+##############
+
+-> Inside of the div, add an h3 tag with the name of the hobby.
+
+##############
+#   Step 3   #
+##############
+
+-> Implement some p tags with descriptive text of the hobby you've chosen.
+
+##############
+#   Step 4   #
+##############
+
+-> Add some images where you would like inside of the hobby divs.
